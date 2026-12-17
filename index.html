@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pagebin — static HTTP &amp; cookie playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#/">pagebin</a>
+    <nav>
+      <a href="#/get">/get</a>
+      <a href="#/cookies">/cookies</a>
+      <a href="#/headers">/headers</a>
+      <a href="#/user-agent">/user-agent</a>
+      <a href="#/uuid">/uuid</a>
+      <a href="#/base64/SGVsbG8gcGFnZWJpbg==">/base64</a>
+      <a href="#/redirect/3">/redirect</a>
+      <a href="#/anything">/anything</a>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <footer>
+    A static, client-side take on <a href="https://httpbin.org" target="_blank" rel="noopener">httpbin.org</a>.
+    Everything runs in your browser.
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
